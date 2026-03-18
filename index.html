@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote + Link Clipper Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f1e8;
+      --card: #fffaf3;
+      --border: #e3c9a7;
+      --text: #2b231d;
+      --muted: #6c5b4d;
+      --accent: #c95e2a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top, rgba(201, 94, 42, 0.12), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(52rem, calc(100% - 2rem));
+      margin: 3rem auto;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      border-radius: 1.5rem;
+      background: var(--card);
+      box-shadow: 0 24px 60px rgba(43, 35, 29, 0.08);
+    }
+
+    h1,
+    h2 {
+      line-height: 1.1;
+      margin: 0 0 1rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+    }
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.25rem;
+    }
+
+    p,
+    li {
+      font-size: 1.04rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--accent);
+      font: 700 0.88rem/1.2 Arial, sans-serif;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .meta,
+    a {
+      color: var(--muted);
+    }
+
+    a {
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.16em;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Privacy Policy</p>
+    <h1>Quote + Link Clipper Privacy Policy</h1>
+    <p class="meta">Last updated: March 18, 2026</p>
+
+    <h2>Overview</h2>
+    <p>
+      Quote + Link Clipper is a local-first Chrome extension for saving selected text,
+      page links, and short personal notes while browsing.
+    </p>
+    <p>
+      This extension is designed to work without an account, without remote sync, and
+      without background crawling.
+    </p>
+
+    <h2>What Data The Extension Handles</h2>
+    <p>When you use Quote + Link Clipper, the extension may handle:</p>
+    <ul>
+      <li>the current page title</li>
+      <li>the current page URL</li>
+      <li>selected text from the current page</li>
+      <li>notes you type into the extension</li>
+      <li>capture metadata such as pinned state and last-opened time</li>
+    </ul>
+
+    <h2>How Data Is Used</h2>
+    <p>The extension uses this information only to support its single purpose:</p>
+    <ul>
+      <li>save quotes, links, and notes</li>
+      <li>help you search and revisit saved captures</li>
+      <li>let you open the original source again</li>
+      <li>let you export your saved data as JSON or Markdown</li>
+    </ul>
+
+    <h2>Where Data Is Stored</h2>
+    <p>Saved captures are stored locally in <code>chrome.storage.local</code> on your device.</p>
+
+    <h2>No Remote Sync</h2>
+    <p>
+      No remote sync is used. The extension does not send your saved captures to a
+      backend server controlled by the developer.
+    </p>
+
+    <h2>No Background Crawling</h2>
+    <p>
+      The extension does not crawl websites in the background. It only reads page
+      title, URL, or selected text when you explicitly trigger the popup, shortcut,
+      or context-menu action.
+    </p>
+
+    <h2>Exports</h2>
+    <p>
+      If you choose to export your data, the extension uses Chrome's download
+      capability to create a local file on your device. Exported files are created
+      only when you explicitly request an export.
+    </p>
+
+    <h2>Data Sharing</h2>
+    <p>
+      The developer does not sell, rent, or broker your data. The extension does not
+      share your saved captures with third parties, except when required by law.
+    </p>
+
+    <h2>Third-Party Services</h2>
+    <p>
+      Quote + Link Clipper does not require an account and does not use a remote
+      analytics or sync service for capture storage.
+    </p>
+    <p>
+      The extension may be distributed through third-party platforms such as GitHub
+      or the Chrome Web Store, but your locally saved captures are not uploaded there
+      by the extension.
+    </p>
+
+    <h2>Your Choices</h2>
+    <ul>
+      <li>delete captures from the extension UI</li>
+      <li>remove the extension from Chrome</li>
+      <li>clear extension storage through Chrome</li>
+      <li>export your saved data before removing the extension</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>
+      Support requests can be sent through the GitHub issue tracker for the main
+      project:
+      <a href="https://github.com/shinymjg77-ux/quote-link-clipper/issues">
+        https://github.com/shinymjg77-ux/quote-link-clipper/issues
+      </a>
+    </p>
+  </main>
+</body>
+</html>
